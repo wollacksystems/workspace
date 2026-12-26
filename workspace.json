@@ -5,14 +5,14 @@
     {
       "name": "wollacksystems.github.io",
       "url": "https://github.com/wollacksystems/wollacksystems.github.io.git",
-      "groups": [
+      "tags": [
         "flagship"
       ]
     },
     {
       "name": "memory",
       "url": "https://github.com/wollacksystems/memory.git",
-      "groups": [
+      "tags": [
         "memory"
       ]
     },
